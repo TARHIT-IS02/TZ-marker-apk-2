@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TZ Marker</string>
+    <string name="app_brand_prefix">TZ</string>
+    <string name="app_brand_suffix">MARKER</string>
+
+    <!-- Navigation Tabs -->
+    <string name="tab_home">Home</string>
+    <string name="tab_settings">Settings</string>
+    <string name="tab_help">Help</string>
+
+    <!-- Status Badges -->
+    <string name="status_ready">Ready</string>
+    <string name="status_drawing">Drawing</string>
+    <string name="status_passthrough">Touch</string>
+    <string name="status_permission_needed">Overlay permission needed</string>
+
+    <!-- Onboarding (no Gemini references) -->
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_get_started">Get started</string>
+    <string name="onboarding_grant_overlay">Allow overlay</string>
+    <string name="onboarding_title_1">Draw over any app</string>
+    <string name="onboarding_body_1">Sketch, circle, and highlight directly on top of your screen without leaving what you are viewing.</string>
+    <string name="onboarding_title_2">Instant bubble control</string>
+    <string name="onboarding_body_2">Tap the floating bubble to draw with tools, tap again to scroll underneath, or drag it to X to stop.</string>
+    <string name="onboarding_title_3">Allow screen overlay</string>
+    <string name="onboarding_body_3">TZ Marker needs permission to display the drawing layer and floating bubble above other apps.</string>
+    <string name="onboarding_step_counter">Step %1$d of %2$d</string>
+
+    <!-- Home Screen (clean & minimal) -->
+    <string name="home_start_marker">Start Marker</string>
+    <string name="home_stop_marker">Stop Marker</string>
+    <string name="home_quick_controls_title">QUICK CONTROLS</string>
+    <string name="home_floating_bubble">Floating bubble</string>
+    <string name="home_floating_bubble_desc">Show movable bubble over other apps</string>
+    <string name="home_current_color">Ink color</string>
+    <string name="home_current_size">Brush size</string>
+
+    <!-- Permission Prompt -->
+    <string name="permission_overlay_missing_title">Overlay permission is off</string>
+    <string name="permission_overlay_missing_body">Allow display over other apps so TZ Marker can draw on your screen.</string>
+    <string name="permission_fix_it">Fix it</string>
+    <string name="permission_granted">Granted</string>
+    <string name="permission_unrestricted">Unrestricted</string>
+
+    <!-- Tools & Overlay Toolbar -->
+    <string name="tool_pen">Pen</string>
+    <string name="tool_highlighter">Highlight</string>
+    <string name="tool_shapes">Shapes</string>
+    <string name="tool_move">Move</string>
+    <string name="tool_eraser">Eraser</string>
+    <string name="tool_undo">Undo</string>
+    <string name="tool_redo">Redo</string>
+    <string name="tool_clear">Clear</string>
+    <string name="tool_color">Color</string>
+    <string name="tool_size">Size</string>
+    <string name="tool_close">Close</string>
+    <string name="tool_delete">Delete</string>
+
+    <!-- Shapes & More Tools -->
+    <string name="shape_rectangle">Box</string>
+    <string name="shape_oval">Circle</string>
+    <string name="shape_line">Line</string>
+    <string name="shape_arrow">Arrow</string>
+    <string name="shape_fill">Fill</string>
+    <string name="more_number_marker">Number</string>
+    <string name="more_text_label">Text</string>
+    <string name="more_laser">Laser</string>
+    <string name="more_auto_fade">Auto-fade</string>
+
+    <!-- Text Label Input -->
+    <string name="text_label_prompt_title">Add text label</string>
+    <string name="text_label_hint">Type English or Bangla text...</string>
+    <string name="action_place">Place</string>
+    <string name="action_cancel">Cancel</string>
+
+    <!-- Undo Snackbar -->
+    <string name="snackbar_cleared">All marks cleared</string>
+    <string name="snackbar_undo">Undo</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_basic_section">BASIC</string>
+    <string name="settings_theme">Theme</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_system">System</string>
+    <string name="settings_bubble_enabled">Floating bubble</string>
+    <string name="settings_bubble_enabled_desc">Keep a movable bubble over other apps</string>
+    <string name="settings_default_color">Default ink color</string>
+    <string name="settings_default_color_desc">Choose a preset or custom studio color</string>
+    <string name="settings_default_size">Default brush size</string>
+    <string name="settings_bubble_size">Bubble size</string>
+    <string name="settings_bubble_preview">Live bubble preview</string>
+    <string name="settings_language">Language</string>
+    <string name="lang_english">English</string>
+    <string name="lang_bangla">Bangla</string>
+    <string name="lang_system">System</string>
+
+    <!-- Tools Toggles Section (OFF by default) -->
+    <string name="settings_tools_section">TOOLS</string>
+    <string name="settings_tools_subtitle">Choose which tools appear in the floating popup toolbar</string>
+    <string name="settings_tool_pen_desc">Freehand drawing pen</string>
+    <string name="settings_tool_shapes_desc">Draw boxes, circles, lines, and arrows</string>
+    <string name="settings_tool_color_desc">Quick ink color palette</string>
+    <string name="settings_tool_size_desc">Adjust brush thickness</string>
+    <string name="settings_tool_autofade_desc">Toggle automatic mark fading</string>
+    <string name="settings_tool_clear_desc">Clear all marks on screen</string>
+    <string name="settings_tool_undo_desc">Step back one mark or edit</string>
+    <string name="settings_tool_redo_desc">Restore an undone mark or edit</string>
+    <string name="settings_tool_move_desc">Select, drag, or delete existing marks</string>
+    <string name="settings_tool_eraser_desc">Erase whole strokes or shapes on touch</string>
+    <string name="settings_tool_highlight_desc">Semi-transparent wide highlighter stroke</string>
+    <string name="settings_tool_number_desc">Tap to drop numbered sequence circles</string>
+    <string name="settings_tool_text_desc">Tap to place English or Bangla labels</string>
+    <string name="settings_tool_laser_desc">Temporary glowing trail for pointing</string>
+
+    <string name="settings_advanced_section">ADVANCED</string>
+    <string name="settings_advanced_show">Show advanced options</string>
+    <string name="settings_advanced_hide">Hide advanced options</string>
+    <string name="settings_default_tool">Default tool</string>
+    <string name="settings_opacity">Brush opacity</string>
+    <string name="settings_auto_fade">Auto-fade marks</string>
+    <string name="settings_auto_fade_desc">Automatically fade marks after a short delay</string>
+    <string name="settings_auto_fade_duration">Fade delay</string>
+    <string name="settings_stylus_only">Stylus-only mode</string>
+    <string name="settings_stylus_only_desc">Ignore finger touches while drawing with a stylus (palm rejection)</string>
+    <string name="settings_confirm_clear">Confirm before Clear all</string>
+    <string name="settings_confirm_clear_desc">Ask before clearing all marks on screen</string>
+    <string name="settings_toolbar_size">Toolbar size</string>
+    <string name="size_small">Small</string>
+    <string name="size_medium">Medium</string>
+    <string name="size_large">Large</string>
+    <string name="settings_bubble_opacity">Bubble opacity</string>
+    <string name="settings_bubble_icon">Bubble icon</string>
+    <string name="settings_bubble_icon_desc">Pick a vector icon or custom photo</string>
+    <string name="settings_bubble_photo">Choose photo</string>
+    <string name="settings_app_icon">App icon</string>
+    <string name="settings_app_icon_desc">Launcher may take a few seconds to refresh</string>
+    <string name="settings_app_icon_gradients">GRADIENT COLORS</string>
+    <string name="settings_reset_defaults">Reset to defaults</string>
+    <string name="settings_reset_confirm_title">Reset all settings?</string>
+    <string name="settings_reset_confirm_body">Restores theme, brush, bubble, tools, and advanced preferences to default values.</string>
+    <string name="action_reset">Reset</string>
+    <string name="settings_reset_done">Settings reset to defaults</string>
+
+    <string name="settings_permissions_section">PERMISSIONS</string>
+    <string name="perm_overlay_title">Display over other apps</string>
+    <string name="perm_overlay_desc">Required to draw marks and show the bubble</string>
+    <string name="perm_notif_title">Notifications</string>
+    <string name="perm_notif_desc">Keeps the overlay running with quick controls</string>
+    <string name="perm_battery_title">Unrestricted battery</string>
+    <string name="perm_battery_desc">Prevents the system from stopping the overlay</string>
+
+    <string name="settings_about_section">ABOUT</string>
+    <string name="about_offline_note">100% offline. No internet, microphone, or storage access used.</string>
+    <string name="about_credits_title">Credits</string>
+    <string name="about_credits_subtitle">Developer info, app overview, and social links</string>
+    <string name="cd_close_credits">Close credits</string>
+    <string name="credits_app_tagline">is a screen-marking overlay APK.</string>
+    <string name="credits_developed_by_prefix">Developed by</string>
+    <string name="credits_about_heading">About TZ Marker</string>
+    <string name="credits_about_body">TZ Marker is an Android screen-marking and annotation overlay app for sketching, highlighting, and drawing shapes directly over any app. It is a clean, offline-first toolkit for screen recordings, live screen sharing, and quick visual notes right from your phone.</string>
+    <string name="credits_copyright">© TZ Marker - Tzerone</string>
+
+    <!-- Custom Color Picker -->
+    <string name="color_picker_title">Ink color</string>
+    <string name="color_presets">PRESETS</string>
+    <string name="color_custom">CUSTOM HEX / SLIDERS</string>
+    <string name="color_hue">Hue</string>
+    <string name="color_saturation">Saturation</string>
+    <string name="color_brightness">Brightness</string>
+    <string name="action_apply">Apply</string>
+
+    <!-- Bubble Icon Presets -->
+    <string name="bubble_icon_pen">Studio Pen</string>
+    <string name="bubble_icon_crosshair">Crosshair</string>
+    <string name="bubble_icon_spark">Spark</string>
+    <string name="bubble_icon_target">Target</string>
+    <string name="bubble_icon_brush">Brush</string>
+
+    <!-- App Icon Presets -->
+    <string name="app_icon_cobalt">Cobalt Pen</string>
+    <string name="app_icon_midnight">Midnight Ink</string>
+    <string name="app_icon_studio">Studio White</string>
+    <string name="app_icon_crimson">Crimson Mark</string>
+    <string name="app_icon_emerald">Emerald Note</string>
+    <string name="app_icon_amber">Amber Spark</string>
+    <string name="app_icon_grad_ocean">Ocean Gradient</string>
+    <string name="app_icon_grad_sunset">Sunset Gradient</string>
+    <string name="app_icon_grad_aurora">Aurora Gradient</string>
+    <string name="app_icon_grad_royal">Royal Gradient</string>
+    <string name="app_icon_grad_berry">Berry Gradient</string>
+    <string name="app_icon_grad_dusk">Dusk Gradient</string>
+    <string name="app_icon_updated_note">App icon updated. Launcher may take a few seconds to refresh.</string>
+
+    <!-- Help Screen (screen recording & Gemini Live instructions live here only) -->
+    <string name="help_faq_section">FREQUENT QUESTIONS</string>
+    <string name="help_q1">How do I mark on screen during screen recording or Gemini Live?</string>
+    <string name="help_a1">Tap Start Marker, then start your screen recording or open Gemini Live with screen sharing turned on. Everything you draw or mark on the overlay is captured directly in the shared screen or recording.</string>
+    <string name="help_q2">How does the floating bubble control drawing and touch?</string>
+    <string name="help_a2">When the floating bubble popup is open, drawing mode is active. Tap the bubble or Close to hide the popup and scroll or tap apps underneath while marks stay visible. Tap or long-press the bubble to reopen the popup, or drag it to the bottom X to stop.</string>
+    <string name="help_q3">Where are Move, Undo, Eraser, Highlight, Text, Number, and Laser?</string>
+    <string name="help_a3">Open Settings and find the Tools section. You can turn each extra tool on or off individually to keep your floating toolbar clean or fully loaded.</string>
+    <string name="help_q4">Can I add a Quick Settings tile?</string>
+    <string name="help_a4">Swipe down twice from the top of your screen, tap Edit on Quick Settings, and drag the TZ Marker tile into your panel for one-tap access anywhere.</string>
+    <string name="help_limitation_section">SYSTEM LIMITATION</string>
+    <string name="help_limitation_title">Protected apps may hide overlays</string>
+    <string name="help_limitation_body">Apps that block screen capture for security reasons (such as banking apps, password managers, and some DRM video players using FLAG_SECURE) prevent Android from showing or capturing overlays on top of them. This is a built-in Android system restriction.</string>
+
+    <!-- Foreground Service & Notification -->
+    <string name="notif_channel_name">Screen Marking Overlay</string>
+    <string name="notif_channel_desc">Shows active marking controls while TZ Marker is running</string>
+    <string name="notif_title_drawing">TZ Marker active - Drawing</string>
+    <string name="notif_title_passthrough">TZ Marker active - Touch pass-through</string>
+    <string name="notif_text_drawing">Popup open for drawing. Drag bubble to X or tap Stop here</string>
+    <string name="notif_text_passthrough">Tap the floating bubble to draw, or Stop to turn off</string>
+    <string name="notif_action_draw">Open tools</string>
+    <string name="notif_action_passthrough">Close tools</string>
+    <string name="notif_action_stop">Stop</string>
+    <string name="fgs_special_use_explanation">Displays a user-initiated transparent drawing overlay and floating toolbar over other apps for screen recording and live screen-share annotation.</string>
+
+    <!-- Quick Settings Tile -->
+    <string name="tile_label">TZ Marker</string>
+    <string name="tile_subtitle_off">Off</string>
+    <string name="tile_subtitle_drawing">Drawing</string>
+    <string name="tile_subtitle_passthrough">Touch</string>
+
+    <!-- Accessibility / Content Descriptions -->
+    <string name="cd_brand_icon">TZ Marker brand icon</string>
+    <string name="cd_bubble">Floating marker bubble</string>
+    <string name="cd_drag_toolbar">Drag toolbar</string>
+    <string name="cd_close_toolbar">Close toolbar</string>
+    <string name="cd_dismiss_target">Drag here to stop TZ Marker</string>
+    <string name="cd_color_swatch">Color %1$s</string>
+    <string name="error_image_load">Could not load the selected photo. Try another image.</string>
+</resources>

@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TZ Marker</string>
+    <string name="app_brand_prefix">TZ</string>
+    <string name="app_brand_suffix">MARKER</string>
+
+    <!-- Navigation Tabs -->
+    <string name="tab_home">হোম</string>
+    <string name="tab_settings">সেটিংস</string>
+    <string name="tab_help">সহায়তা</string>
+
+    <!-- Status Badges -->
+    <string name="status_ready">প্রস্তুত</string>
+    <string name="status_drawing">আঁকা চলছে</string>
+    <string name="status_passthrough">টাচ মোড</string>
+    <string name="status_permission_needed">ওভারলে অনুমতি প্রয়োজন</string>
+
+    <!-- Onboarding (no Gemini references) -->
+    <string name="onboarding_skip">এড়িয়ে যান</string>
+    <string name="onboarding_next">পরবর্তী</string>
+    <string name="onboarding_get_started">শুরু করুন</string>
+    <string name="onboarding_grant_overlay">ওভারলে অনুমতি দিন</string>
+    <string name="onboarding_title_1">যেকোনো অ্যাপের উপর আঁকুন</string>
+    <string name="onboarding_body_1">বর্তমান অ্যাপ না ছেড়েই সরাসরি স্ক্রিনের উপর স্কেচ, বৃত্ত এবং হাইলাইট করুন।</string>
+    <string name="onboarding_title_2">দ্রুত বাবল নিয়ন্ত্রণ</string>
+    <string name="onboarding_body_2">আঁকার টুল খুলতে বাবলে ট্যাপ করুন, নিচের অ্যাপ চালাতে আবার ট্যাপ করুন, অথবা বন্ধ করতে নিচের X চিহ্নে টেনে আনুন।</string>
+    <string name="onboarding_title_3">স্ক্রিন ওভারলে চালু করুন</string>
+    <string name="onboarding_body_3">অন্যান্য অ্যাপের উপর আঁকার লেয়ার ও ভাসমান বাবল দেখাতে TZ Marker-এর অনুমতি প্রয়োজন।</string>
+    <string name="onboarding_step_counter">ধাপ %1$d / %2$d</string>
+
+    <!-- Home Screen (clean & minimal) -->
+    <string name="home_start_marker">মার্কার শুরু করুন</string>
+    <string name="home_stop_marker">মার্কার বন্ধ করুন</string>
+    <string name="home_quick_controls_title">দ্রুত নিয়ন্ত্রণ</string>
+    <string name="home_floating_bubble">ভাসমান বাবল</string>
+    <string name="home_floating_bubble_desc">অন্যান্য অ্যাপের উপর সরানো যায় এমন বাবল দেখান</string>
+    <string name="home_current_color">কালির রঙ</string>
+    <string name="home_current_size">ব্রাশের আকার</string>
+
+    <!-- Permission Prompt -->
+    <string name="permission_overlay_missing_title">ওভারলে অনুমতি বন্ধ আছে</string>
+    <string name="permission_overlay_missing_body">স্ক্রিনে আঁকার জন্য অন্যান্য অ্যাপের উপর দেখানোর অনুমতি দিন।</string>
+    <string name="permission_fix_it">ঠিক করুন</string>
+    <string name="permission_granted">অনুমোদিত</string>
+    <string name="permission_unrestricted">অবারিত</string>
+
+    <!-- Tools & Overlay Toolbar -->
+    <string name="tool_pen">কলম</string>
+    <string name="tool_highlighter">হাইলাইট</string>
+    <string name="tool_shapes">আকার</string>
+    <string name="tool_move">সরান</string>
+    <string name="tool_eraser">রাবার</string>
+    <string name="tool_undo">পূর্বাবস্থা</string>
+    <string name="tool_redo">পুনরায়</string>
+    <string name="tool_clear">মুছুন</string>
+    <string name="tool_color">রঙ</string>
+    <string name="tool_size">আকার</string>
+    <string name="tool_close">লুকান</string>
+    <string name="tool_delete">মুছে ফেলুন</string>
+
+    <!-- Shapes & More Tools -->
+    <string name="shape_rectangle">বক্স</string>
+    <string name="shape_oval">বৃত্ত</string>
+    <string name="shape_line">রেখা</string>
+    <string name="shape_arrow">তীর</string>
+    <string name="shape_fill">ভরাট</string>
+    <string name="more_number_marker">নম্বর</string>
+    <string name="more_text_label">লেখা</string>
+    <string name="more_laser">লেজার</string>
+    <string name="more_auto_fade">অটো-ফেড</string>
+
+    <!-- Text Label Input -->
+    <string name="text_label_prompt_title">টেক্সট লেবেল যোগ করুন</string>
+    <string name="text_label_hint">বাংলা বা ইংরেজি লেখা লিখুন...</string>
+    <string name="action_place">বসান</string>
+    <string name="action_cancel">বাতিল</string>
+
+    <!-- Undo Snackbar -->
+    <string name="snackbar_cleared">সব চিহ্ন মুছে ফেলা হয়েছে</string>
+    <string name="snackbar_undo">ফিরিয়ে আনুন</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_basic_section">মূল সেটিংস</string>
+    <string name="settings_theme">থিম</string>
+    <string name="theme_light">লাইট</string>
+    <string name="theme_dark">ডার্ক</string>
+    <string name="theme_system">সিস্টেম</string>
+    <string name="settings_bubble_enabled">ভাসমান বাবল</string>
+    <string name="settings_bubble_enabled_desc">অন্যান্য অ্যাপের উপর সরানো যায় এমন বাবল রাখুন</string>
+    <string name="settings_default_color">ডিফল্ট কালির রঙ</string>
+    <string name="settings_default_color_desc">প্রিসেট বা কাস্টম রঙ বেছে নিন</string>
+    <string name="settings_default_size">ডিফল্ট ব্রাশের আকার</string>
+    <string name="settings_bubble_size">বাবলের আকার</string>
+    <string name="settings_bubble_preview">লাইভ বাবল প্রিভিউ</string>
+    <string name="settings_language">ভাষা</string>
+    <string name="lang_english">English</string>
+    <string name="lang_bangla">বাংলা</string>
+    <string name="lang_system">সিস্টেম</string>
+
+    <!-- Tools Toggles Section (OFF by default) -->
+    <string name="settings_tools_section">টুলস</string>
+    <string name="settings_tools_subtitle">ভাসমান পপআপ টুলবারে কোন টুলগুলো দেখাবে তা নির্বাচন করুন</string>
+    <string name="settings_tool_pen_desc">মুক্তহাতে আঁকার কলম</string>
+    <string name="settings_tool_shapes_desc">বক্স, বৃত্ত, রেখা ও তীর চিহ্ন আঁকুন</string>
+    <string name="settings_tool_color_desc">দ্রুত কালির রঙ নির্বাচন</string>
+    <string name="settings_tool_size_desc">ব্রাশের পুরুত্ব পরিবর্তন করুন</string>
+    <string name="settings_tool_autofade_desc">অটোমেটিক চিহ্ন ফেড চালু বা বন্ধ করুন</string>
+    <string name="settings_tool_clear_desc">স্ক্রিনের সব চিহ্ন মুছে ফেলুন</string>
+    <string name="settings_tool_undo_desc">একটি দাগ বা পরিবর্তন পিছনে ফিরিয়ে আনুন</string>
+    <string name="settings_tool_redo_desc">বাতিল করা দাগ বা পরিবর্তন পুনরায় আনুন</string>
+    <string name="settings_tool_move_desc">আগে আঁকা চিহ্ন নির্বাচন, সরানো বা মুছে ফেলুন</string>
+    <string name="settings_tool_eraser_desc">স্পর্শ করে পুরো দাগ বা আকার মুছে ফেলুন</string>
+    <string name="settings_tool_highlight_desc">আধা-স্বচ্ছ চওড়া হাইলাইটার স্ট্রোক</string>
+    <string name="settings_tool_number_desc">ট্যাপ করে ক্রমিক নম্বর বৃত্ত বসান</string>
+    <string name="settings_tool_text_desc">ট্যাপ করে বাংলা বা ইংরেজি লেখা বসান</string>
+    <string name="settings_tool_laser_desc">পয়েন্ট করার জন্য অস্থায়ী আলোকিত রেখা</string>
+
+    <string name="settings_advanced_section">উন্নত সেটিংস</string>
+    <string name="settings_advanced_show">উন্নত অপশন দেখান</string>
+    <string name="settings_advanced_hide">উন্নত অপশন লুকান</string>
+    <string name="settings_default_tool">ডিফল্ট টুল</string>
+    <string name="settings_opacity">ব্রাশের স্বচ্ছতা</string>
+    <string name="settings_auto_fade">অটো-ফেড চিহ্ন</string>
+    <string name="settings_auto_fade_desc">নির্দিষ্ট সময় পর চিহ্নগুলো নিজে থেকেই মুছে যাবে</string>
+    <string name="settings_auto_fade_duration">ফেড সময়</string>
+    <string name="settings_stylus_only">শুধু স্টাইলাস মোড</string>
+    <string name="settings_stylus_only_desc">স্টাইলাস দিয়ে আঁকার সময় আঙুলের স্পর্শ উপেক্ষা করুন</string>
+    <string name="settings_confirm_clear">সব মোছার আগে নিশ্চিত করুন</string>
+    <string name="settings_confirm_clear_desc">সব চিহ্ন মুছে ফেলার আগে জিজ্ঞাসা করুন</string>
+    <string name="settings_toolbar_size">টুলবারের আকার</string>
+    <string name="size_small">ছোট</string>
+    <string name="size_medium">মাঝারি</string>
+    <string name="size_large">বড়</string>
+    <string name="settings_bubble_opacity">বাবলের স্বচ্ছতা</string>
+    <string name="settings_bubble_icon">বাবল আইকন</string>
+    <string name="settings_bubble_icon_desc">ভেক্টর আইকন বা কাস্টম ছবি বেছে নিন</string>
+    <string name="settings_bubble_photo">ছবি বেছে নিন</string>
+    <string name="settings_app_icon">অ্যাপ আইকন</string>
+    <string name="settings_app_icon_desc">লঞ্চার আপডেট হতে কয়েক সেকেন্ড সময় লাগতে পারে</string>
+    <string name="settings_app_icon_gradients">গ্রেডিয়েন্ট রঙ</string>
+    <string name="settings_reset_defaults">ডিফল্টে রিসেট করুন</string>
+    <string name="settings_reset_confirm_title">সব সেটিংস রিসেট করবেন?</string>
+    <string name="settings_reset_confirm_body">থিম, ব্রাশ, বাবল, টুলস এবং উন্নত অপশনগুলো আগের ডিফল্ট অবস্থায় ফিরে যাবে।</string>
+    <string name="action_reset">রিসেট</string>
+    <string name="settings_reset_done">সেটিংস ডিফল্টে রিসেট করা হয়েছে</string>
+
+    <string name="settings_permissions_section">অনুমতিসমূহ</string>
+    <string name="perm_overlay_title">অন্যান্য অ্যাপের উপর প্রদর্শন</string>
+    <string name="perm_overlay_desc">চিহ্ন আঁকা এবং বাবল দেখানোর জন্য প্রয়োজন</string>
+    <string name="perm_notif_title">নোটিফিকেশন</string>
+    <string name="perm_notif_desc">দ্রুত নিয়ন্ত্রণসহ ওভারলে চালু রাখে</string>
+    <string name="perm_battery_title">অবারিত ব্যাটারি</string>
+    <string name="perm_battery_desc">সিস্টেম যেন ওভারলে বন্ধ না করে তা নিশ্চিত করে</string>
+
+    <string name="settings_about_section">সম্পর্কে</string>
+    <string name="about_offline_note">সম্পূর্ণ অফলাইন। কোনো ইন্টারনেট, মাইক্রোফোন বা স্টোরেজ ব্যবহার করে না।</string>
+    <string name="about_credits_title">ক্রেডিট</string>
+    <string name="about_credits_subtitle">ডেভেলপার পরিচিতি, অ্যাপের তথ্য ও সোশ্যাল লিংক</string>
+    <string name="cd_close_credits">ক্রেডিট বন্ধ করুন</string>
+    <string name="credits_app_tagline">একটি স্ক্রিন-মার্কিং ওভারলে অ্যাপ।</string>
+    <string name="credits_developed_by_prefix">ডেভেলপার</string>
+    <string name="credits_about_heading">TZ Marker সম্পর্কে</string>
+    <string name="credits_about_body">TZ Marker একটি অ্যান্ড্রয়েড স্ক্রিন-মার্কিং ওভারলে অ্যাপ যা যেকোনো অ্যাপের উপর সরাসরি আঁকা, হাইলাইট করা এবং শেপ যোগ করার সুবিধা দেয়। স্ক্রিন রেকর্ডিং, লাইভ স্ক্রিন শেয়ারিং এবং দ্রুত নোট নেওয়ার জন্য এটি একটি সহজ ও সম্পূর্ণ অফলাইন টুলকিট।</string>
+    <string name="credits_copyright">© TZ Marker - Tzerone</string>
+
+    <!-- Custom Color Picker -->
+    <string name="color_picker_title">কালির রঙ</string>
+    <string name="color_presets">প্রিসেট</string>
+    <string name="color_custom">কাস্টম রঙ</string>
+    <string name="color_hue">হিউ</string>
+    <string name="color_saturation">স্যাচুরেশন</string>
+    <string name="color_brightness">উজ্জ্বলতা</string>
+    <string name="action_apply">প্রয়োগ করুন</string>
+
+    <!-- Bubble Icon Presets -->
+    <string name="bubble_icon_pen">স্টুডিও কলম</string>
+    <string name="bubble_icon_crosshair">ক্রসহেয়ার</string>
+    <string name="bubble_icon_spark">স্পার্ক</string>
+    <string name="bubble_icon_target">টার্গেট</string>
+    <string name="bubble_icon_brush">ব্রাশ</string>
+
+    <!-- App Icon Presets -->
+    <string name="app_icon_cobalt">কোবাল্ট কলম</string>
+    <string name="app_icon_midnight">মিডনাইট কালি</string>
+    <string name="app_icon_studio">স্টুডিও সাদা</string>
+    <string name="app_icon_crimson">ক্রিমসন মার্ক</string>
+    <string name="app_icon_emerald">এমেরাল্ড নোট</string>
+    <string name="app_icon_amber">অ্যাম্বার স্পার্ক</string>
+    <string name="app_icon_grad_ocean">ওশান গ্রেডিয়েন্ট</string>
+    <string name="app_icon_grad_sunset">সানসেট গ্রেডিয়েন্ট</string>
+    <string name="app_icon_grad_aurora">অরোরা গ্রেডিয়েন্ট</string>
+    <string name="app_icon_grad_royal">রয়্যাল গ্রেডিয়েন্ট</string>
+    <string name="app_icon_grad_berry">বেরি গ্রেডিয়েন্ট</string>
+    <string name="app_icon_grad_dusk">ডাস্ক গ্রেডিয়েন্ট</string>
+    <string name="app_icon_updated_note">অ্যাপ আইকন পরিবর্তন হয়েছে। লঞ্চার আপডেট হতে কয়েক সেকেন্ড সময় লাগতে পারে।</string>
+
+    <!-- Help Screen (screen recording & Gemini Live instructions live here only) -->
+    <string name="help_faq_section">সাধারণ প্রশ্নাবলি</string>
+    <string name="help_q1">স্ক্রিন রেকর্ডিং বা Gemini Live-এর সময় কীভাবে মার্ক করবো?</string>
+    <string name="help_a1">মার্কার শুরু করুন চাপুন, তারপর আপনার স্ক্রিন রেকর্ডিং চালু করুন অথবা Gemini Live-এ স্ক্রিন শেয়ার শুরু করুন। ওভারলেতে আপনার আঁকা বা মার্ক করা সব কিছু সরাসরি রেকর্ডিং বা শেয়ার করা ভিডিওতে দেখা যাবে।</string>
+    <string name="help_q2">ভাসমান বাবল কীভাবে আঁকা ও স্পর্শ নিয়ন্ত্রণ করে?</string>
+    <string name="help_a2">বাবলের পপআপ খোলা থাকলে আঁকার মোড চালু থাকে। পপআপ লুকাতে বাবল বা লুকান বোতামে ট্যাপ করে নিচের অ্যাপ স্ক্রল বা টাচ করতে পারবেন (দাগগুলো দৃশ্যমান থাকবে)। পপআপ আবার খুলতে বাবলে ট্যাপ বা লং-প্রেস করুন, অথবা বন্ধ করতে নিচের X চিহ্নে টেনে আনুন।</string>
+    <string name="help_q3">Move, Undo, Eraser, Highlight, Text, Number ও Laser কোথায় পাবো?</string>
+    <string name="help_a3">সেটিংস খুলে টুলস অংশে যান। ভাসমান টুলবার পরিষ্কার রাখতে বা আপনার প্রয়োজন মতো প্রতিটি অতিরিক্ত টুল আলাদাভাবে চালু বা বন্ধ করতে পারবেন।</string>
+    <string name="help_q4">আমি কি কুইক সেটিংস টাইল যোগ করতে পারি?</string>
+    <string name="help_a4">স্ক্রিনের উপর থেকে দুবার নিচে সোয়াইপ করুন, এডিট চাপুন এবং এক ট্যাপে চালু করতে TZ Marker টাইলটি টেনে আনুন।</string>
+    <string name="help_limitation_section">সিস্টেম সীমাবদ্ধতা</string>
+    <string name="help_limitation_title">সুরক্ষিত অ্যাপ ওভারলে লুকাতে পারে</string>
+    <string name="help_limitation_body">নিরাপত্তার কারণে যে অ্যাপগুলো স্ক্রিন ক্যাপচার ব্লক করে (যেমন ব্যাংকিং অ্যাপ, পাসওয়ার্ড ম্যানেজার বা FLAG_SECURE ব্যবহারকারী ভিডিও অ্যাপ), সেগুলোর উপর অ্যান্ড্রয়েড ওভারলে দেখানো বা ক্যাপচার করা বন্ধ রাখতে পারে। এটি অ্যান্ড্রয়েডের নিজস্ব সিস্টেম সীমাবদ্ধতা।</string>
+
+    <!-- Foreground Service & Notification -->
+    <string name="notif_channel_name">স্ক্রিন মার্কিং ওভারলে</string>
+    <string name="notif_channel_desc">TZ Marker চালু থাকলে দ্রুত নিয়ন্ত্রণের নোটিফিকেশন দেখায়</string>
+    <string name="notif_title_drawing">TZ Marker চালু - আঁকা চলছে</string>
+    <string name="notif_title_passthrough">TZ Marker চালু - টাচ মোড</string>
+    <string name="notif_text_drawing">আঁকার পপআপ খোলা আছে। বন্ধ করতে বাবল X-এ টেনে আনুন বা বন্ধ চাপুন</string>
+    <string name="notif_text_passthrough">আঁকতে ভাসমান বাবলে ট্যাপ করুন, অথবা বন্ধ চাপুন</string>
+    <string name="notif_action_draw">টুল খুলুন</string>
+    <string name="notif_action_passthrough">টুল লুকান</string>
+    <string name="notif_action_stop">বন্ধ</string>
+    <string name="fgs_special_use_explanation">স্ক্রিন রেকর্ডিং ও লাইভ স্ক্রিন শেয়ার করার সময় অন্যান্য অ্যাপের উপর ব্যবহারকারীর আঁকার জন্য স্বচ্ছ ওভারলে ও ভাসমান টুলবার প্রদর্শন করে।</string>
+
+    <!-- Quick Settings Tile -->
+    <string name="tile_label">TZ Marker</string>
+    <string name="tile_subtitle_off">বন্ধ</string>
+    <string name="tile_subtitle_drawing">আঁকা চলছে</string>
+    <string name="tile_subtitle_passthrough">টাচ মোড</string>
+
+    <!-- Accessibility / Content Descriptions -->
+    <string name="cd_brand_icon">TZ Marker ব্র্যান্ড আইকন</string>
+    <string name="cd_bubble">ভাসমান মার্কার বাবল</string>
+    <string name="cd_drag_toolbar">টুলবার সরান</string>
+    <string name="cd_close_toolbar">টুলবার বন্ধ করুন</string>
+    <string name="cd_dismiss_target">TZ Marker বন্ধ করতে এখানে টেনে আনুন</string>
+    <string name="cd_color_swatch">রঙ %1$s</string>
+    <string name="error_image_load">নির্বাচিত ছবিটি লোড করা যায়নি। অন্য ছবি চেষ্টা করুন।</string>
+</resources>

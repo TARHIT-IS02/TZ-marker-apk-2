@@ -1,0 +1,6 @@
+{
+  "name": "TZ Marker",
+  "description": "Screen-marking overlay app for drawing, highlighting, and annotating directly over any app during screen sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
