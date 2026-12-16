@@ -74,6 +74,7 @@ fun CreditsDialog(
         ) {
             Surface(
                 modifier = Modifier
+                    .testTag("credits_dialog")
                     .widthIn(max = 380.dp)
                     .fillMaxWidth()
                     .shadow(

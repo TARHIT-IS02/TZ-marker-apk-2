@@ -223,7 +223,8 @@ class ExampleRobolectricTest {
         // Open Credits dialog from Settings -> About and verify it displays and closes cleanly
         composeRule.onNodeWithTag("settings_credits_row").performScrollTo().performClick()
         composeRule.waitForIdle()
-        composeRule.onNodeWithText("Tzerone - Tarhit").assertIsDisplayed()
+        composeRule.onNodeWithTag("credits_dialog").assertIsDisplayed()
+        composeRule.onNodeWithText("Tzerone - Tarhit", substring = true).assertIsDisplayed()
         composeRule.onNodeWithTag("credits_close_button").performClick()
         composeRule.waitForIdle()
 
